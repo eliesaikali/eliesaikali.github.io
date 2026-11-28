@@ -4,6 +4,7 @@ lang: fr
 title: Écoulements dilatables à faible nombre de Mach
 description: Sûreté hydrogène, stockage souterrain de gaz, piles à combustible.
 permalink: /research/low-mach/
+img: assets/img/research/lowmach_dns_hydrogen.jpg
 importance: 1
 ---
 
@@ -11,7 +12,7 @@ importance: 1
 
 J'étudie les jets légers en milieu confiné, typiques d'une fuite d'hydrogène dans une enceinte ventilée.
 Les simulations LES sont validées par comparaison avec des mesures expérimentales.
-Des DNS de référence, jusqu'à 2 milliards de mailles, complètent ces calculs.
+Des DNS de référence complètent ces calculs : jusqu'à 2 milliards de mailles, sur environ 50 000 processus MPI (IRENE AMD, ROME).
 
 Exemple : LES avec TRUST/TrioCFD d'environ 250 millions de mailles, sur 5 376 processus MPI (IRENE ROME, CCRT), dans la cavité GAMELAN de 1 m³ à deux évents.
 

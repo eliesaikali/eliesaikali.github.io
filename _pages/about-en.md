@@ -3,6 +3,8 @@ layout: about
 lang: en
 title: home
 permalink: /
+banner: assets/img/research/banner_kelvin_helmholtz.jpg
+banner_alt: Kelvin–Helmholtz instability simulated with TRUST
 subtitle: Research scientist at <a href="https://www.cea.fr/en/">CEA Paris-Saclay</a>. Lecturer at <a href="https://www.cnam.fr/">Cnam</a>.
 
 profile:
@@ -36,6 +38,21 @@ The common thread is the production of reference calculations to assess and impr
 I also [teach applied mathematics at Cnam]({{ '/teaching/' | relative_url }}).
 
 <div style="clear: both;"></div>
+
+<div class="home-band">
+
+<h2><a href="{{ '/research/' | relative_url }}">research</a></h2>
+
+<div class="projects">
+  {% assign sorted_projects = site.projects | sort: "importance" %}
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4">
+    {% for project in sorted_projects %}
+      {% include projects.liquid %}
+    {% endfor %}
+  </div>
+</div>
+
+</div>
 
 ## news
 

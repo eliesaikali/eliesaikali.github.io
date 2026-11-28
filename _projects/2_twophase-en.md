@@ -4,6 +4,7 @@ lang: en
 title: Two-phase and interfacial flows
 description: Plateau–Rayleigh instability, SPH on GPU, vortex reactors.
 permalink: /research/two-phase/
+img: assets/img/research/twophase_emptying_tank.jpg
 importance: 2
 ---
 

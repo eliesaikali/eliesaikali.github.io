@@ -4,6 +4,7 @@ lang: fr
 title: Calcul scientifique et HPC
 description: Socle commun. Développement de la plateforme open source TRUST, du CPU au GPU.
 permalink: /research/hpc/
+img: assets/img/research/hpc_trust_instabilities.jpg
 importance: 0
 ---
 

@@ -4,6 +4,7 @@ lang: fr
 title: Écoulements diphasiques et interfaciels
 description: Instabilité de Plateau–Rayleigh, méthode SPH sur GPU, réacteurs à effet vortex.
 permalink: /research/two-phase/
+img: assets/img/research/twophase_emptying_tank.jpg
 importance: 2
 ---
 

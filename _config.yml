@@ -10,7 +10,7 @@ contact_note:
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Élie Saikali, ingénieur-chercheur au CEA Paris-Saclay. Modélisation physique et simulation HPC des systèmes énergétiques complexes.
 footer_text: >
-  &copy; Élie Saikali &middot; <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a> &middot;
+  <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a> &middot;
   <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>
 keywords: CFD, HPC, TRUST, low Mach number flows, two-phase flows, radiative heat transfer, SPH
 lang: fr # the language of your site (for example: en, fr, cn, ru, etc.)
@@ -94,7 +94,7 @@ al_folio:
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
+footer_fixed: false
 search_enabled: true
 socials_in_search: true
 posts_in_search: true

@@ -3,6 +3,8 @@ layout: about
 lang: fr
 title: accueil
 permalink: /
+banner: assets/img/research/banner_kelvin_helmholtz.jpg
+banner_alt: Instabilité de Kelvin–Helmholtz simulée avec TRUST
 subtitle: Ingénieur-chercheur au <a href="https://www.cea.fr/">CEA Paris-Saclay</a>. Chargé de cours au <a href="https://www.cnam.fr/">Cnam</a>.
 
 profile:
@@ -36,6 +38,21 @@ Le fil conducteur est la production de calculs de référence pour évaluer et a
 J'enseigne aussi [les mathématiques appliquées au Cnam]({{ '/teaching/' | relative_url }}).
 
 <div style="clear: both;"></div>
+
+<div class="home-band">
+
+<h2><a href="{{ '/research/' | relative_url }}">recherche</a></h2>
+
+<div class="projects">
+  {% assign sorted_projects = site.projects | sort: "importance" %}
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4">
+    {% for project in sorted_projects %}
+      {% include projects.liquid %}
+    {% endfor %}
+  </div>
+</div>
+
+</div>
 
 ## actualités
 

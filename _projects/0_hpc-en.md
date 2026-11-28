@@ -4,6 +4,7 @@ lang: en
 title: Scientific computing and HPC
 description: Common basis. Development of the open-source TRUST platform, from CPU to GPU.
 permalink: /research/hpc/
+img: assets/img/research/hpc_trust_instabilities.jpg
 importance: 0
 ---
 
