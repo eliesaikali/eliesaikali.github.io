@@ -85,11 +85,45 @@ html[data-theme="dark"] .home-band {
   background: rgba(38, 152, 186, 0.1);
 }
 
-// Research cards: images of equal height.
-.projects .card .card-img-top,
-.projects .card img {
-  height: 160px;
-  object-fit: cover;
+// Research cards: our own grid (the theme's row-cols-* classes are not available
+// with the Tailwind style engine), images of equal height.
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 1rem;
+  margin-top: 0.5rem;
+
+  > .col {
+    width: auto;
+    max-width: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .card {
+    height: 100%;
+    overflow: hidden;
+  }
+
+  figure,
+  picture {
+    margin: 0;
+  }
+
+  .card img {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+  }
+}
+
+.research-grid-wide {
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+
+  .card img {
+    height: 190px;
+  }
 }
 
 .projects .card .card-title {

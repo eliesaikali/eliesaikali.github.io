@@ -45,7 +45,7 @@ J'enseigne aussi [les mathématiques appliquées au Cnam]({{ '/teaching/' | rela
 
 <div class="projects">
   {% assign sorted_projects = site.projects | sort: "importance" %}
-  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4">
+  <div class="research-grid">
     {% for project in sorted_projects %}
       {% include projects.liquid %}
     {% endfor %}
