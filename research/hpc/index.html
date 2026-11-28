@@ -1,0 +1,219 @@
+<!DOCTYPE html> <html lang="fr"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Calcul scientifique et HPC | Élie Saikali </title> <meta name="author" content="Élie Saikali"> <meta name="description" content="Socle commun. Développement de la plateforme open source TRUST, du CPU au GPU."> <meta name="keywords" content="CFD, HPC, TRUST, low Mach number flows, two-phase flows, radiative heat transfer, SPH"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%E2%9A%9B%EF%B8%8F&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://eliesaikali.github.io/research/hpc/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <span class="font-weight-bold">Élie</span> Saikali </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">accueil </a> </li> <li class="nav-item active"> <a class="nav-link" href="/research/">recherche <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/team/">équipe </a> </li> <li class="nav-item "> <a class="nav-link" href="/software/">logiciels </a> </li> <li class="nav-item "> <a class="nav-link" href="/teaching/">enseignement </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">cv </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="nav-item"> <a class="nav-link" href="/en/research/hpc/" hreflang="en" lang="en">EN</a> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Calcul scientifique et HPC</h1> <p class="post-description">Socle commun. Développement de la plateforme open source TRUST, du CPU au GPU.</p> </header> <article> <p>Depuis 2020, je suis l’un des principaux développeurs de <a href="https://cea-trust-platform.github.io" rel="external nofollow noopener" target="_blank">TRUST</a>, la plateforme open source de CFD du CEA. Ce travail sert de socle aux trois axes de recherche.</p> <h2 id="contributions">Contributions</h2> <ul> <li>Schémas spatiaux et temporels, architecture du code.</li> <li>Indexation 64 bits pour les très grands maillages.</li> <li>Interpolation parallèle avec MEDCoupling.</li> <li>Post-traitement massivement parallèle au format CGNS.</li> <li>Module multiphasique, modèles dilatables et modèles de rayonnement.</li> <li>Module de champ de phase de TrioCFD.</li> <li>Contribution au portage GPU.</li> <li>Nombreux couplages de codes du CEA.</li> <li>Décomposition de domaine espace–temps (thèse de V. Kraemer).</li> </ul> <h2 id="publications-associées">Publications associées</h2> <div class="publications"> <ol class="bibliography"> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">EPJ N</abbr> </div> <div id="saikali2025trust" class="col-sm-8"> <div class="title">TRUST: the HPC open-source CFD platform – from CPU to GPU</div> <div class="author"> <em>Elie Saikali</em>, Adrien Bruneton, Pierre Ledac, and Remi Bourgeois </div> <div class="periodical"> <em>EPJ Nuclear Sciences &amp; Technologies</em>, 2025 </div> <div class="periodical"> </div> <div class="links"> <a href="https://doi.org/10.1051/epjn/2025050" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">DOI</a> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">saikali2025trust</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Saikali, Elie and Bruneton, Adrien and Ledac, Pierre and Bourgeois, Remi}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{{TRUST}: the {HPC} open-source {CFD} platform -- from {CPU} to {GPU}}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{EPJ Nuclear Sciences \&amp; Technologies}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{11}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{53}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2025}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1051/epjn/2025050}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> </div> <div id="eon2026lithium" class="col-sm-8"> <div class="title">Emergent domain morphologies during lithium staging in graphite: a 2D multilayer Cahn–Hilliard study</div> <div class="author"> Luis Eon, Romain Le Tellier, Hervé Manzanarez, Mathis Plapp, <em>Elie Saikali</em>, and Marion Chandesris </div> <div class="periodical"> 2026 </div> <div class="periodical"> In preparation </div> <div class="links"> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@unpublished</span><span class="p">{</span><span class="nl">eon2026lithium</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Eon, Luis and Le Tellier, Romain and Manzanarez, Herv{\'e} and Plapp, Mathis and Saikali, Elie and Chandesris, Marion}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Emergent domain morphologies during lithium staging in graphite: a {2D} multilayer {Cahn--Hilliard} study}</span><span class="p">,</span>
+  <span class="na">note</span> <span class="p">=</span> <span class="s">{In preparation}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2026}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">SNA+MC</abbr> </div> <div id="saikali2024gpu" class="col-sm-8"> <div class="title">Performances of the CFD open-source HPC platform TRUST on GPUs</div> <div class="author"> <em>Elie Saikali</em>, Adrien Bruneton, and Pierre Ledac </div> <div class="periodical"> <em>In SNA+MC 2024, EPJ Web of Conferences</em>, 2024 </div> <div class="periodical"> </div> <div class="links"> <a href="https://doi.org/10.1051/epjconf/202430203004" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">DOI</a> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">saikali2024gpu</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Saikali, Elie and Bruneton, Adrien and Ledac, Pierre}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Performances of the {CFD} open-source {HPC} platform {TRUST} on {GPUs}}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{SNA+MC 2024, EPJ Web of Conferences}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{302}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{03004}</span><span class="p">,</span>
+  <span class="na">address</span> <span class="p">=</span> <span class="s">{Paris, France}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2024}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1051/epjconf/202430203004}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">SNA+MC</abbr> </div> <div id="reiss2024multiphase" class="col-sm-8"> <div class="title">Presenting the multi-phase solver implemented in the open source TrioCFD code based on the TRUST HPC platform</div> <div class="author"> Corentin Reiss, Antoine Gerschenfeld, <em>Elie Saikali</em>, Yannick Gorsse, and Alan Burlot </div> <div class="periodical"> <em>In SNA+MC 2024, EPJ Web of Conferences</em>, 2024 </div> <div class="periodical"> </div> <div class="links"> <a href="https://doi.org/10.1051/epjconf/202430203001" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">DOI</a> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">reiss2024multiphase</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Reiss, Corentin and Gerschenfeld, Antoine and Saikali, Elie and Gorsse, Yannick and Burlot, Alan}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Presenting the multi-phase solver implemented in the open source {TrioCFD} code based on the {TRUST HPC} platform}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{SNA+MC 2024, EPJ Web of Conferences}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{302}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{03001}</span><span class="p">,</span>
+  <span class="na">address</span> <span class="p">=</span> <span class="s">{Paris, France}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2024}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1051/epjconf/202430203001}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">CANUM</abbr> </div> <div id="japhet2026canum" class="col-sm-8"> <div class="title">Couplage de la décomposition de domaine (OSWR) avec un algorithme de projection de pression</div> <div class="author"> Caroline Japhet, Valentin Kraemer, Pascal Omnes, and <em>Elie Saikali</em> </div> <div class="periodical"> <em>In CANUM 2026 – Congrès National d’Analyse Numérique</em>, 2026 </div> <div class="periodical"> </div> <div class="links"> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">japhet2026canum</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Japhet, Caroline and Kraemer, Valentin and Omnes, Pascal and Saikali, Elie}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Couplage de la d{\'e}composition de domaine ({OSWR}) avec un algorithme de projection de pression}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{CANUM 2026 -- Congr{\`e}s National d'Analyse Num{\'e}rique}</span><span class="p">,</span>
+  <span class="na">address</span> <span class="p">=</span> <span class="s">{Saint-Jacut-de-la-Mer, France}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2026}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">FMC</abbr> </div> <div id="couvez2024fmc" class="col-sm-8"> <div class="title">Code coupling for the tube support plate clogging in steam generators</div> <div class="author"> Antonin Couvez, S. Gyuran, N. Leterrier, Pascal Omnes, and <em>Elie Saikali</em> </div> <div class="periodical"> <em>In FMC 2024 – XXVI Fluid Mechanics Conference</em>, 2024 </div> <div class="periodical"> </div> <div class="links"> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">couvez2024fmc</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Couvez, Antonin and Gyuran, S. and Leterrier, N. and Omnes, Pascal and Saikali, Elie}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Code coupling for the tube support plate clogging in steam generators}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{FMC 2024 -- XXVI Fluid Mechanics Conference}</span><span class="p">,</span>
+  <span class="na">address</span> <span class="p">=</span> <span class="s">{Warsaw, Poland}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2024}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> </ol> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Élie Saikali. © Élie Saikali · <a href="https://github.com/alshedivat/al-folio" target="_blank" rel="external nofollow noopener">al-folio</a> · <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a> </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-accueil",
+    title: "accueil",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-recherche",
+          title: "recherche",
+          description: "Modélisation physique et simulation HPC des systèmes énergétiques complexes.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/research/";
+          },
+        },{id: "nav-publications",
+          title: "publications",
+          description: "Articles, conférences et thèse, du plus récent au plus ancien. Les articles soumis et en préparation sont indiqués comme tels.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "nav-équipe",
+          title: "équipe",
+          description: "Doctorants, post-doctorants et stagiaires que j&#39;encadre ou ai encadrés.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/team/";
+          },
+        },{id: "nav-logiciels",
+          title: "logiciels",
+          description: "Codes que je développe et outils que j&#39;utilise.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/software/";
+          },
+        },{id: "nav-enseignement",
+          title: "enseignement",
+          description: "Chargé de cours au Cnam depuis 2018.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/teaching/";
+          },
+        },{id: "nav-cv",
+          title: "cv",
+          description: "Parcours, responsabilités et habilitation à diriger des recherches.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
+        },{id: "news-matthieu-rykner-a-soutenu-sa-thèse-sur-les-bouchons-liquides-dans-les-capillaires-de-piles-à-combustible",
+          title: 'Matthieu Rykner a soutenu sa thèse sur les bouchons liquides dans les capillaires...',
+          description: "",
+          section: "News",},{id: "news-article-publié-dans-computers-amp-amp-fluids-sur-les-termes-acoustiques-de-la-méthode-sph-faiblement-compressible-doi",
+          title: 'Article publié dans Computers &amp;amp;amp; Fluids sur les termes acoustiques de la méthode...',
+          description: "",
+          section: "News",},{id: "news-début-de-la-thèse-d-antonin-monneret-sur-le-transfert-de-chaleur-par-rayonnement-que-je-co-encadre",
+          title: 'Début de la thèse d’Antonin Monneret sur le transfert de chaleur par rayonnement,...',
+          description: "",
+          section: "News",},{id: "news-dépôt-de-mon-dossier-d-habilitation-à-diriger-des-recherches-au-cnam-soutenance-prévue-en-2027",
+          title: 'Dépôt de mon dossier d’habilitation à diriger des recherches au Cnam. Soutenance prévue...',
+          description: "",
+          section: "News",},{id: "projects-calcul-scientifique-et-hpc",
+          title: 'Calcul scientifique et HPC',
+          description: "Socle commun. Développement de la plateforme open source TRUST, du CPU au GPU.",
+          section: "Projects",handler: () => {
+              window.location.href = "/research/hpc/";
+            },},{id: "projects-écoulements-dilatables-à-faible-nombre-de-mach",
+          title: 'Écoulements dilatables à faible nombre de Mach',
+          description: "Sûreté hydrogène, stockage souterrain de gaz, piles à combustible.",
+          section: "Projects",handler: () => {
+              window.location.href = "/research/low-mach/";
+            },},{id: "projects-écoulements-diphasiques-et-interfaciels",
+          title: 'Écoulements diphasiques et interfaciels',
+          description: "Instabilité de Plateau–Rayleigh, méthode SPH sur GPU, réacteurs à effet vortex.",
+          section: "Projects",handler: () => {
+              window.location.href = "/research/two-phase/";
+            },},{id: "projects-transferts-radiatifs",
+          title: 'Transferts radiatifs',
+          description: "Axe en développement. Rayonnement en milieux transparents et semi-transparents, facteurs de vue Monte Carlo.",
+          section: "Projects",handler: () => {
+              window.location.href = "/research/radiation/";
+            },},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%65%6C%69%65.%73%61%69%6B%61%6C%69@%63%65%61.%66%72", "_blank");
+        },
+      },{
+        id: 'social-scholar',
+        title: 'Google Scholar',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://scholar.google.com/citations?user=y7KK9cIAAAAJ", "_blank");
+        },
+      },{
+        id: 'social-orcid',
+        title: 'ORCID',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://orcid.org/0000-0002-3525-7063", "_blank");
+        },
+      },{
+        id: 'social-hal',
+        title: 'HAL',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://cv.hal.science/elie-saikali", "_blank");
+        },
+      },{
+        id: 'social-researchgate',
+        title: 'ResearchGate',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.researchgate.net/profile/Elie-Saikali/", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/eliesaikali", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/%C3%A9lie-saikali-aa3b3826", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> </body> </html>
