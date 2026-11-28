@@ -1,115 +1,441 @@
 ---
 ---
+% ============================================================================
+%  papers.bib -- publications of Elie Saikali (site eliesaikali.github.io)
+%  Source: references.bib of the HDR manuscript (own works only), same
+%  author lists and statuses as the frozen CV.
+%  Added for the site: bernardmichel2017ichs (from the previous website).
+%
+%  al-folio fields:
+%    abbr        badge shown on the left of the entry
+%    selected    entry shown on the home page
+%    bibtex_show "Bib" button
+%    hal         HAL identifier ("HAL" button)
+% ============================================================================
 
-@string{aps = {American Physical Society,}}
-
-@book{einstein1920relativity,
-  title     = {Relativity: the Special and General Theory},
-  author    = {Einstein, Albert},
-  year      = {1920},
-  publisher = {Methuen & Co Ltd},
-  html      = {relativity.html}
+% ------------------------------------------------------------ Journal papers --
+@article{roumet2026transients,
+  abbr        = {IJHFF},
+  author      = {Roumet, Elie and Nop, Raksmy and Dorville, Nicolas and Bourcier, Christophe and Saikali, Elie and Duluc, Marie-Christine},
+  title       = {Exponential wall heat-flux transients in turbulent channel flow},
+  journal     = {International Journal of Heat and Fluid Flow},
+  year        = {2026},
+  note        = {Accepted for publication},
+  bibtex_show = {true}
 }
 
-@book{einstein1956investigations,
-  bibtex_show = {true},
-  title       = {Investigations on the Theory of the Brownian Movement},
-  author      = {Einstein, Albert},
-  year        = {1956},
-  publisher   = {Courier Corporation},
-  preview     = {brownian-motion.gif}
+@article{bilotta2026acoustic,
+  abbr        = {C\&F},
+  author      = {Bilotta, Giuseppe and Zarei, Alireza and Cristofaro, Roberta and H{\'e}rault, Alexis and Saikali, Elie and Derakhti, Morteza},
+  title       = {Computational performance versus numerical accuracy in the acoustic terms of weakly-compressible {SPH}},
+  journal     = {Computers \& Fluids},
+  volume      = {323},
+  pages       = {107350},
+  year        = {2027},
+  doi         = {10.1016/j.compfluid.2026.107350},
+  bibtex_show = {true}
 }
 
-@article{einstein1950meaning,
-  abbr        = {AJP},
-  bibtex_show = {true},
-  title       = {The meaning of relativity},
-  author      = {Einstein, Albert and Taub, AH},
-  journal     = {American Journal of Physics},
-  volume      = {18},
-  number      = {6},
-  pages       = {403--404},
-  year        = {1950},
-  publisher   = {American Association of Physics Teachers}
+@article{saikali2025trust,
+  abbr        = {EPJ N},
+  author      = {Saikali, Elie and Bruneton, Adrien and Ledac, Pierre and Bourgeois, Remi},
+  title       = {{TRUST}: the {HPC} open-source {CFD} platform -- from {CPU} to {GPU}},
+  journal     = {EPJ Nuclear Sciences \& Technologies},
+  volume      = {11},
+  pages       = {53},
+  year        = {2025},
+  doi         = {10.1051/epjn/2025050},
+  selected    = {true},
+  bibtex_show = {true}
 }
 
-@article{PhysRev.47.777,
-  abbr              = {PhysRev},
-  title             = {Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?},
-  author            = {Einstein*†, A. and Podolsky*, B. and Rosen*, N.},
-  abstract          = {In a complete theory there is an element corresponding to each element of reality. A sufficient condition for the reality of a physical quantity is the possibility of predicting it with certainty, without disturbing the system. In quantum mechanics in the case of two physical quantities described by non-commuting operators, the knowledge of one precludes the knowledge of the other. Then either (1) the description of reality given by the wave function in quantum mechanics is not complete or (2) these two quantities cannot have simultaneous reality. Consideration of the problem of making predictions concerning a system on the basis of measurements made on another system that had previously interacted with it leads to the result that if (1) is false then (2) is also false. One is thus led to conclude that the description of reality as given by a wave function is not complete.},
-  journal           = {Phys. Rev.},
-  location          = {New Jersey},
-  volume            = {47},
-  issue             = {10},
-  pages             = {777--780},
-  numpages          = {0},
-  year              = {1935},
-  month             = {May},
-  publisher         = aps,
-  doi               = {10.1103/PhysRev.47.777},
-  url               = {https://link.aps.org/doi/10.1103/PhysRev.47.777},
-  html              = {https://journals.aps.org/pr/abstract/10.1103/PhysRev.47.777},
-  pdf               = {example_pdf.pdf},
-  altmetric         = {248277},
-  dimensions        = {true},
-  google_scholar_id = {qyhmnyLat1gC},
-  video             = {https://www.youtube-nocookie.com/embed/aqz-KE-bpKQ},
-  additional_info   = {. *More Information* can be [found here](https://github.com/alshedivat/al-folio/)},
-  annotation        = {* Example use of superscripts<br>† Albert Einstein},
-  selected          = {true},
-  inspirehep_id     = {3255}
+@article{rykner2024plateau,
+  abbr        = {JFM},
+  author      = {Rykner, Matthieu and Saikali, Elie and Bruneton, Adrien and Mathieu, Beno{\^i}t and Nikolayev, Vadim S.},
+  title       = {{Plateau--Rayleigh} instability in a capillary: assessing the importance of inertia},
+  journal     = {Journal of Fluid Mechanics},
+  volume      = {1001},
+  pages       = {A15},
+  year        = {2024},
+  doi         = {10.1017/jfm.2024.1024},
+  selected    = {true},
+  bibtex_show = {true}
 }
 
-@article{einstein1905molekularkinetischen,
-  title     = {{\"U}ber die von der molekularkinetischen Theorie der W{\"a}rme geforderte Bewegung von in ruhenden Fl{\"u}ssigkeiten suspendierten Teilchen},
-  author    = {Einstein, A.},
-  journal   = {Annalen der physik},
-  volume    = {322},
-  number    = {8},
-  pages     = {549--560},
-  year      = {1905},
-  publisher = {Wiley Online Library}
+@article{tecchio2024microlayer,
+  abbr        = {IJHMT},
+  author      = {Tecchio, Cassiano and Cariteau, Benjamin and Le Houedec, Corentin and Bois, Guillaume and Saikali, Elie and Zalczer, Gilbert and Vassant, Simon and Roca i Cabarrocas, Pere and Bulkin, Pavel and Charliac, J{\'e}r{\^o}me and Nikolayev, Vadim S.},
+  title       = {Microlayer evaporation during bubble growth in nucleate boiling},
+  journal     = {International Journal of Heat and Mass Transfer},
+  volume      = {231},
+  pages       = {125860},
+  year        = {2024},
+  doi         = {10.1016/j.ijheatmasstransfer.2024.125860},
+  bibtex_show = {true}
 }
 
-@article{einstein1905movement,
-  abbr    = {Ann. Phys.},
-  title   = {Un the movement of small particles suspended in statiunary liquids required by the molecular-kinetic theory 0f heat},
-  author  = {Einstein, A.},
-  journal = {Ann. Phys.},
-  volume  = {17},
-  pages   = {549--560},
-  year    = {1905}
+@article{saikali2022reaction,
+  abbr        = {CEC},
+  author      = {Saikali, Elie and Bois, Guillaume and Rodio, M. G. and Bieder, Ulrich and Bertrand, M. and Leterrier, N. and Dolias, Y.},
+  title       = {Influence of the hydrodynamics and the reaction-rate formulation in modeling infinitely fast irreversible reactions in a turbulent un-baffled chemical reactor},
+  journal     = {Chemical Engineering Communications},
+  volume      = {209},
+  number      = {3},
+  pages       = {291--321},
+  year        = {2022},
+  doi         = {10.1080/00986445.2020.1864627},
+  bibtex_show = {true}
 }
 
-@article{einstein1905electrodynamics,
-  title  = {On the electrodynamics of moving bodies},
-  author = {Einstein, A.},
-  year   = {1905}
+@article{bilotta2022bicgstab,
+  abbr        = {JCP},
+  author      = {Bilotta, Giuseppe and Zago, Vito and Centorrino, Veronica and Dalrymple, Robert A. and H{\'e}rault, Alexis and Del Negro, Ciro and Saikali, Elie},
+  title       = {A numerically robust, parallel-friendly variant of {BiCGSTAB} for the semi-implicit integration of the viscous term in {Smoothed Particle Hydrodynamics}},
+  journal     = {Journal of Computational Physics},
+  volume      = {466},
+  pages       = {111413},
+  year        = {2022},
+  doi         = {10.1016/j.jcp.2022.111413},
+  selected    = {true},
+  bibtex_show = {true}
 }
 
-@article{einstein1905photoelectriceffect,
-  bibtex_show = {true},
-  abbr        = {Ann. Phys.},
-  title       = {{{\"U}ber einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt}},
-  author      = {Albert Einstein},
-  abstract    = {This is the abstract text.},
-  journal     = {Ann. Phys.},
-  volume      = {322},
-  number      = {6},
-  pages       = {132--148},
-  year        = {1905},
-  doi         = {10.1002/andp.19053220607},
-  award       = {Albert Einstein receveid the **Nobel Prize in Physics** 1921 *for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect*},
-  award_name  = {Nobel Prize}
+@article{saikali2021vortex,
+  abbr        = {NED},
+  author      = {Saikali, Elie and Bois, Guillaume and Rodio, M. G. and Bieder, Ulrich and Burlot, Alan and Bertrand, M.},
+  title       = {Validation of the hydrodynamics in a turbulent un-baffled vortex reactor at two different stirring {Reynolds} numbers},
+  journal     = {Nuclear Engineering and Design},
+  volume      = {384},
+  pages       = {111450},
+  year        = {2021},
+  doi         = {10.1016/j.nucengdes.2021.111450},
+  bibtex_show = {true}
 }
 
-@book{przibram1967letters,
-  bibtex_show = {true},
-  title       = {Letters on wave mechanics},
-  author      = {Einstein, Albert and Schrödinger, Erwin and Planck, Max and Lorentz, Hendrik Antoon and Przibram, Karl},
-  year        = {1967},
-  publisher   = {Vision},
-  preview     = {wave-mechanics.gif},
-  abbr        = {Vision}
+@article{saikali2020confined,
+  abbr        = {IJHMT},
+  author      = {Saikali, Elie and Sergent, Anne and Wang, Yanshu and Le Qu{\'e}r{\'e}, Patrick and Bernard-Michel, Gilles and Tenaud, Christian},
+  title       = {A well-resolved numerical study of a turbulent buoyant helium jet in a highly-confined two-vented enclosure},
+  journal     = {International Journal of Heat and Mass Transfer},
+  volume      = {163},
+  pages       = {120470},
+  year        = {2020},
+  doi         = {10.1016/j.ijheatmasstransfer.2020.120470},
+  selected    = {true},
+  bibtex_show = {true}
+}
+
+@article{saikali2020stirred,
+  abbr        = {CES},
+  author      = {Saikali, Elie and Rodio, M. G. and Bois, Guillaume and Bieder, Ulrich and Leterrier, N. and Bertrand, M. and Dolias, Y.},
+  title       = {Validation of the hydrodynamics in a turbulent un-baffled stirred tank: a necessity for vortex-reactor precipitation studies},
+  journal     = {Chemical Engineering Science},
+  volume      = {214},
+  pages       = {115426},
+  year        = {2020},
+  doi         = {10.1016/j.ces.2019.115426},
+  bibtex_show = {true}
+}
+
+@article{saikali2020single,
+  abbr        = {IJCFD},
+  author      = {Saikali, Elie and Bilotta, Giuseppe and H{\'e}rault, Alexis and Zago, Vito},
+  title       = {Accuracy improvements for single precision implementations of the {SPH} method},
+  journal     = {International Journal of Computational Fluid Dynamics},
+  volume      = {34},
+  number      = {10},
+  pages       = {774--787},
+  year        = {2020},
+  doi         = {10.1080/10618562.2020.1836357},
+  bibtex_show = {true}
+}
+
+@article{bernardmichel2019comparisons,
+  abbr        = {IJHE},
+  author      = {Bernard-Michel, Gilles and Saikali, Elie and Sergent, Anne and Tenaud, Christian},
+  title       = {Comparisons of experimental measurements and large eddy simulations for a helium release in a two vents enclosure},
+  journal     = {International Journal of Hydrogen Energy},
+  volume      = {44},
+  number      = {17},
+  pages       = {8935--8953},
+  year        = {2019},
+  doi         = {10.1016/j.ijhydene.2018.07.120},
+  bibtex_show = {true}
+}
+
+@article{saikali2019domain,
+  abbr        = {IJHE},
+  author      = {Saikali, Elie and Bernard-Michel, Gilles and Sergent, Anne and Tenaud, Christian and Salem, R.},
+  title       = {Highly resolved large eddy simulations of a binary mixture flow in a cavity with two vents: influence of the computational domain},
+  journal     = {International Journal of Hydrogen Energy},
+  volume      = {44},
+  number      = {17},
+  pages       = {8856--8873},
+  year        = {2019},
+  doi         = {10.1016/j.ijhydene.2018.08.108},
+  bibtex_show = {true}
+}
+
+% ----------------------------------------------------------------- Submitted --
+@unpublished{saikali2026ducts,
+  abbr        = {Submitted},
+  author      = {Saikali, Elie},
+  title       = {Friction-dominated gas flows in long ducts with a segregated low-{Mach} solver: total-pressure equation of state, energy consistency and time coupling},
+  note        = {Submitted to Computers \& Fluids},
+  month       = {10},
+  year        = {2026},
+  bibtex_show = {true}
+}
+
+@unpublished{saikali2026jcp,
+  abbr        = {Submitted},
+  author      = {Saikali, Elie},
+  title       = {Beyond the uniform thermodynamic pressure: a low-{Mach} number model with hydrostatic correction for stratified closed domains},
+  note        = {Submitted to Journal of Computational Physics},
+  month       = {10},
+  year        = {2026},
+  bibtex_show = {true}
+}
+
+% ------------------------------------------------------------ In preparation --
+@unpublished{rykner2026gasflow,
+  abbr        = {In prep.},
+  author      = {Rykner, Matthieu and Saikali, Elie and Bruneton, Adrien and Mathieu, Beno{\^i}t and Nikolayev, Vadim S.},
+  title       = {{Plateau--Rayleigh} instability in a capillary: effect of an imposed gas flow},
+  note        = {In preparation},
+  year        = {2026},
+  bibtex_show = {true}
+}
+
+@unpublished{eon2026lithium,
+  abbr        = {In prep.},
+  author      = {Eon, Luis and Le Tellier, Romain and Manzanarez, Herv{\'e} and Plapp, Mathis and Saikali, Elie and Chandesris, Marion},
+  title       = {Emergent domain morphologies during lithium staging in graphite: a {2D} multilayer {Cahn--Hilliard} study},
+  note        = {In preparation},
+  year        = {2026},
+  bibtex_show = {true}
+}
+
+% ------------------------------------------------ Peer-reviewed conferences --
+@inproceedings{letellier2026ermsar,
+  abbr        = {ERMSAR},
+  author      = {Le Tellier, Romain and Saikali, Elie and Calloo, Ansar},
+  title       = {Direct numerical evaluation of core equivalent conductivity: a comparative analysis of open rod and flat plate assemblies},
+  booktitle   = {ERMSAR 2026 -- 12th European Review Meeting on Severe Accident Research},
+  address     = {Madrid, Spain},
+  year        = {2026},
+  bibtex_show = {true}
+}
+
+@inproceedings{bulgarelli2026physor,
+  abbr        = {PHYSOR},
+  author      = {Bulgarelli, Lorenzo and Calloo, Ansar and Saikali, Elie and Le Tellier, Romain},
+  title       = {A {Monte Carlo} ray tracing algorithm for estimating view factors for the {TRUST/TrioCFD} code system},
+  booktitle   = {PHYSOR 2026 -- International Conference on Physics of Reactors},
+  address     = {Turin, Italy},
+  year        = {2026},
+  bibtex_show = {true}
+}
+
+@inproceedings{saikali2024gpu,
+  abbr        = {SNA+MC},
+  author      = {Saikali, Elie and Bruneton, Adrien and Ledac, Pierre},
+  title       = {Performances of the {CFD} open-source {HPC} platform {TRUST} on {GPUs}},
+  booktitle   = {SNA+MC 2024, EPJ Web of Conferences},
+  volume      = {302},
+  pages       = {03004},
+  address     = {Paris, France},
+  year        = {2024},
+  doi         = {10.1051/epjconf/202430203004},
+  bibtex_show = {true}
+}
+
+@inproceedings{reiss2024multiphase,
+  abbr        = {SNA+MC},
+  author      = {Reiss, Corentin and Gerschenfeld, Antoine and Saikali, Elie and Gorsse, Yannick and Burlot, Alan},
+  title       = {Presenting the multi-phase solver implemented in the open source {TrioCFD} code based on the {TRUST HPC} platform},
+  booktitle   = {SNA+MC 2024, EPJ Web of Conferences},
+  volume      = {302},
+  pages       = {03001},
+  address     = {Paris, France},
+  year        = {2024},
+  doi         = {10.1051/epjconf/202430203001},
+  bibtex_show = {true}
+}
+
+@inproceedings{tecchio2024exhft,
+  abbr        = {ExHFT},
+  author      = {Tecchio, Cassiano and Le Houedec, Corentin and Cariteau, Benjamin and Bois, Guillaume and Saikali, Elie and Zalczer, Gilbert and Roca i Cabarrocas, Pere and Bulkin, Pavel and Charliac, J{\'e}r{\^o}me and Vassant, Simon and Nikolayev, Vadim S.},
+  title       = {Near-wall heat transfer phenomena during bubble growth in nucleate boiling},
+  booktitle   = {ExHFT-10 -- 10th World Conference on Experimental Heat Transfer, Fluid Mechanics and Thermodynamics},
+  address     = {Rhodes, Greece},
+  pages       = {94--96},
+  year        = {2024},
+  hal         = {cea-05043044},
+  bibtex_show = {true}
+}
+
+@inproceedings{bilotta2023spheric,
+  abbr        = {SPHERIC},
+  author      = {Bilotta, Giuseppe and H{\'e}rault, Alexis and Saikali, Elie and Dalrymple, Robert A.},
+  title       = {Stability and performance of the acoustic terms in {WCSPH}},
+  booktitle   = {17th SPHERIC International Workshop},
+  address     = {Rhodes, Greece},
+  year        = {2023},
+  bibtex_show = {true}
+}
+
+@inproceedings{saikali2021ichs,
+  abbr        = {ICHS},
+  author      = {Saikali, Elie and Ledac, Pierre and Bruneton, Adrien and Khizar, A. and Bourcier, Christophe and Bernard-Michel, Gilles and Adam, E. and Houssin-Agbomson, D.},
+  title       = {Numerical modeling of a moderate hydrogen leakage in a typical two-vented fuel cell configuration},
+  booktitle   = {International Conference on Hydrogen Safety (ICHS 2021)},
+  address     = {Edinburgh (virtual), United Kingdom},
+  year        = {2021},
+  bibtex_show = {true}
+}
+
+@inproceedings{ruizvasquez2021isic,
+  abbr        = {ISIC},
+  author      = {Ruiz Vasquez, C. C. and Lebaz, N. and Mangin, D. and Bertrand, M. and Saikali, Elie and others},
+  title       = {A compartmental-based approach for the modelling of a vortex precipitation reactor for nuclear energy applications},
+  booktitle   = {21st International Symposium on Industrial Crystallization},
+  address     = {Potsdam, Germany},
+  year        = {2021},
+  hal         = {hal-03334748},
+  bibtex_show = {true}
+}
+
+@inproceedings{saikali2020ath,
+  abbr        = {ATH},
+  author      = {Saikali, Elie and Rodio, M. G. and Bois, Guillaume and Bieder, Ulrich and Leterrier, N. and Bertrand, M.},
+  title       = {Validation of the hydrodynamics in a turbulent un-baffled vortex-reactor at two different stirring {Reynolds} numbers},
+  booktitle   = {Advances in Thermal Hydraulics 2020 (ATH-2020)},
+  address     = {Palaiseau (virtual), France},
+  year        = {2020},
+  bibtex_show = {true}
+}
+
+@inproceedings{wang2019ichtfm,
+  abbr        = {Conf.},
+  author      = {Wang, Yanshu and Sergent, Anne and Bernard-Michel, Gilles and Le Qu{\'e}r{\'e}, Patrick and Saikali, Elie},
+  title       = {Numerical assessment of confinement effect and flow structure in case of hydrogen release in a two-vented cavity},
+  booktitle   = {International Conference on Heat Transfer, Fluid Mechanics and Thermodynamics},
+  address     = {Wicklow, Ireland},
+  year        = {2019},
+  bibtex_show = {true}
+}
+
+@inproceedings{bilotta2019spheric,
+  abbr        = {SPHERIC},
+  author      = {Bilotta, Giuseppe and Zago, Vito and H{\'e}rault, Alexis and Saikali, Elie and Dalrymple, Robert A.},
+  title       = {Bigger, cleaner, faster: notes on the implementation of a powerful, flexible, high-performance {SPH} computational engine},
+  booktitle   = {14th SPHERIC International Workshop},
+  address     = {Exeter, United Kingdom},
+  year        = {2019},
+  bibtex_show = {true}
+}
+
+@inproceedings{saikali2018eccm,
+  abbr        = {ECCM-ECFD},
+  author      = {Saikali, Elie and Sergent, Anne and Tenaud, Christian and Bernard-Michel, Gilles},
+  title       = {Numerical modelling of an air-helium buoyant jet in a two vented enclosure},
+  booktitle   = {ECCM-ECFD 2018 -- 7th European Conference on Computational Fluid Dynamics},
+  address     = {Glasgow, United Kingdom},
+  year        = {2018},
+  bibtex_show = {true}
+}
+
+@inproceedings{saikali2017ichs,
+  abbr        = {ICHS},
+  author      = {Saikali, Elie and Bernard-Michel, Gilles and Sergent, Anne and Tenaud, Christian and Salem, R.},
+  title       = {Highly resolved large eddy simulations of a transitional air-helium buoyant jet in a two vented enclosure: validation against particle image velocimetry experiments},
+  booktitle   = {International Conference on Hydrogen Safety (ICHS 2017)},
+  address     = {Hamburg, Germany},
+  year        = {2017},
+  bibtex_show = {true}
+}
+
+% Added for the site, from the publication list of the previous website.
+% Not in the frozen CV of the HDR dossier.
+@inproceedings{bernardmichel2017ichs,
+  abbr        = {ICHS},
+  author      = {Bernard-Michel, Gilles and Saikali, Elie and Houssin-Agbomson, D.},
+  title       = {Experimental measurements, {CFD} simulations and model for helium release in a two vents enclosure},
+  booktitle   = {International Conference on Hydrogen Safety (ICHS 2017)},
+  address     = {Hamburg, Germany},
+  year        = {2017},
+  bibtex_show = {true}
+}
+
+% ------------------------------------------------------ Other communications --
+@inproceedings{japhet2026canum,
+  abbr        = {CANUM},
+  author      = {Japhet, Caroline and Kraemer, Valentin and Omnes, Pascal and Saikali, Elie},
+  title       = {Couplage de la d{\'e}composition de domaine ({OSWR}) avec un algorithme de projection de pression},
+  booktitle   = {CANUM 2026 -- Congr{\`e}s National d'Analyse Num{\'e}rique},
+  address     = {Saint-Jacut-de-la-Mer, France},
+  year        = {2026},
+  bibtex_show = {true}
+}
+
+@inproceedings{rykner2025ima,
+  abbr        = {IMA},
+  author      = {Rykner, Matthieu and Dietze, G. and Bruneton, Adrien and Saikali, Elie and Mathieu, Beno{\^i}t and Nikolayev, Vadim S.},
+  title       = {Convective-absolute and dripping-jetting transitions in core-annular flow within fuel cells},
+  booktitle   = {12th Conference of the International Marangoni Association},
+  address     = {Madrid, Spain},
+  year        = {2025},
+  bibtex_show = {true}
+}
+
+@inproceedings{rykner2025icmf,
+  abbr        = {ICMF},
+  author      = {Rykner, Matthieu and Saikali, Elie and Bruneton, Adrien and Mathieu, Beno{\^i}t and Nikolayev, Vadim S.},
+  title       = {Numerical modelling of {Plateau--Rayleigh} instability in capillary tubes of fuel cells},
+  booktitle   = {International Conference on Multiphase Flow (ICMF 2025)},
+  address     = {Toulouse, France},
+  year        = {2025},
+  bibtex_show = {true}
+}
+
+@inproceedings{couvez2024fmc,
+  abbr        = {FMC},
+  author      = {Couvez, Antonin and Gyuran, S. and Leterrier, N. and Omnes, Pascal and Saikali, Elie},
+  title       = {Code coupling for the tube support plate clogging in steam generators},
+  booktitle   = {FMC 2024 -- XXVI Fluid Mechanics Conference},
+  address     = {Warsaw, Poland},
+  year        = {2024},
+  bibtex_show = {true}
+}
+
+@inproceedings{wang2019cfm,
+  abbr        = {CFM},
+  author      = {Wang, Yanshu and Sergent, Anne and Bernard-Michel, Gilles and Le Qu{\'e}r{\'e}, Patrick and Saikali, Elie},
+  title       = {Effet du confinement sur le d{\'e}veloppement d'un panache l{\'e}ger turbulent au sein d'une cavit{\'e} munie de deux {\'e}vents},
+  booktitle   = {CFM 2019 -- 24e Congr{\`e}s Fran{\c c}ais de M{\'e}canique},
+  address     = {Brest, France},
+  year        = {2019},
+  bibtex_show = {true}
+}
+
+@inproceedings{saikali2017cfm,
+  abbr        = {CFM},
+  author      = {Saikali, Elie and Sergent, Anne and Bernard-Michel, Gilles and Tenaud, Christian},
+  title       = {Large eddy simulations of an air-helium buoyant jet in a two vented enclosure: influence of the outlet boundary condition},
+  booktitle   = {CFM 2017 -- 23e Congr{\`e}s Fran{\c c}ais de M{\'e}canique},
+  address     = {Lille, France},
+  year        = {2017},
+  bibtex_show = {true}
+}
+
+% -------------------------------------------------------------------- Thesis --
+@phdthesis{saikali2018thesis,
+  abbr        = {PhD},
+  author      = {Saikali, Elie},
+  title       = {Numerical modelling of an air-helium buoyant jet in a two vented enclosure},
+  school      = {Sorbonne Universit{\'e}},
+  year        = {2018},
+  hal         = {tel-01777609},
+  bibtex_show = {true}
 }

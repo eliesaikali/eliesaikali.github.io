@@ -1,34 +1,40 @@
 ---
 layout: about
-title: about
+lang: fr
+title: accueil
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Ingénieur-chercheur au <a href="https://www.cea.fr/">CEA Paris-Saclay</a>. Chargé de cours au <a href="https://www.cnam.fr/">Cnam</a>.
 
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: false
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>CEA Paris-Saclay</p>
+    <p>DES/ISAS/DM2S/SGLS/LCAN</p>
+    <p>91191 Gif-sur-Yvette Cedex</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: false # the list is placed below, with a French heading
+social: true
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
-
+  enabled: false # news will be added in a second step
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+Je suis ingénieur-chercheur au CEA Paris-Saclay. Je développe des modèles physiques et des simulations HPC pour des systèmes énergétiques complexes.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+Mes travaux reposent sur la plateforme open source [TRUST](https://cea-trust-platform.github.io), dont je suis l'un des principaux développeurs. Ils s'organisent en trois axes :
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+- les écoulements dilatables à faible nombre de Mach ;
+- les écoulements diphasiques et interfaciels ;
+- les transferts radiatifs.
+
+Le fil conducteur est la production de calculs de référence pour évaluer et améliorer des modèles plus simples.
+
+J'enseigne aussi les mathématiques appliquées au Cnam.
+
+## [publications choisies]({{ '/publications/' | relative_url }})
+
+{% include selected_papers.liquid %}
