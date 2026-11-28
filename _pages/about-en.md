@@ -35,6 +35,8 @@ The common thread is the production of reference calculations to assess and impr
 
 I also teach applied mathematics at Cnam.
 
+<div style="clear: both;"></div>
+
 ## [selected publications]({{ '/publications/' | relative_url }})
 
 {% include selected_papers.liquid %}

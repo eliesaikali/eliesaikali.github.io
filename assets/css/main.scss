@@ -1,0 +1,59 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+@charset "utf-8";
+
+/* Built-in Sass modules you’ll likely use across partials */
+@use "sass:math";
+@use "sass:string";
+
+/* Configure your design tokens BEFORE loading any of your partials.
+   Make sure `_sass/_variables.scss` declares `$max-content-width: 72rem !default;` */
+@use "variables" with (
+  $max-content-width: {{ site.max_width | default:  "930px" }}
+);
+
+/* Your project partials — convert these files to `@use "variables";`
+   (or `@use "variables" as *;`) inside each file and qualify variables if needed. */
+@use "themes";
+@use "layout";
+
+// Core styles organized by usage
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+
+// Other specialized styles
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+/*******************************************************************************
+ * Site-specific adjustments (eliesaikali.github.io)
+ * This file shadows assets/css/main.scss of al_folio_core. Everything above
+ * is the original file; only the block below is ours.
+ ******************************************************************************/
+
+// Accent colour: the theme's own blue instead of the default purple (light mode).
+// Dark mode keeps the theme's cyan.
+:root {
+  --global-theme-color: #{variables.$blue-color};
+  --global-hover-color: #{variables.$blue-color};
+}
+
+// Home page: smaller photo, address in the body font.
+@media (min-width: 576px) {
+  .profile {
+    width: 24%;
+  }
+}
+
+.profile .more-info {
+  font-family: inherit;
+  font-size: 0.9rem;
+  color: var(--global-text-color-light);
+}

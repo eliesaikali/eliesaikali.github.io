@@ -35,6 +35,8 @@ Le fil conducteur est la production de calculs de référence pour évaluer et a
 
 J'enseigne aussi les mathématiques appliquées au Cnam.
 
+<div style="clear: both;"></div>
+
 ## [publications choisies]({{ '/publications/' | relative_url }})
 
 {% include selected_papers.liquid %}
