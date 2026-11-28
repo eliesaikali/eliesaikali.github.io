@@ -16,6 +16,11 @@ bilingue avec [jekyll-polyglot](https://github.com/untra/polyglot) : français s
 | `_bibliography/papers.bib` | travaux personnels, repris du `.bib` du manuscrit d'HDR |
 | `_includes/header.liquid` | copie de l'en-tête d'`al_folio_core` + bouton FR/EN |
 | `assets/img/prof_pic.jpg` | photo |
+| `_pages/research*.md`, `_projects/*.md` | page Recherche : socle HPC + 3 axes, publications associées par axe (champ `axis` du `.bib`) |
+| `_pages/team*.md`, `software*.md`, `teaching*.md`, `cv*.md` | équipe, logiciels, enseignement, CV |
+| `_news/*.md` | actualités (une version FR et une EN, même `permalink`) |
+| `_pages/redirect-*.md` | anciennes adresses `/publi/` et `/links/` redirigées |
+| `assets/css/main.scss` | copie de la feuille d'`al_folio_core` + réglages (couleur, photo, adresse) |
 | exemples supprimés | `_posts`, `_news`, `_projects`, `_teachings`, `_books`, pages de démonstration, workflows autres que `deploy.yml` |
 
 ## Ajouter une page

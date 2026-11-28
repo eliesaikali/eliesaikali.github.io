@@ -27,15 +27,29 @@ I am a research scientist at CEA Paris-Saclay. I develop physical models and HPC
 
 My work relies on the open-source [TRUST](https://cea-trust-platform.github.io) platform, of which I am one of the main developers. It is organised in three axes:
 
-- low-Mach-number variable-density flows;
-- two-phase and interfacial flows;
-- radiative heat transfer.
+- [low-Mach-number variable-density flows]({{ '/research/low-mach/' | relative_url }});
+- [two-phase and interfacial flows]({{ '/research/two-phase/' | relative_url }});
+- [radiative heat transfer]({{ '/research/radiation/' | relative_url }}).
 
 The common thread is the production of reference calculations to assess and improve simpler models.
 
-I also teach applied mathematics at Cnam.
+I also [teach applied mathematics at Cnam]({{ '/teaching/' | relative_url }}).
 
 <div style="clear: both;"></div>
+
+## news
+
+<div class="news">
+  <table class="table table-sm table-borderless">
+    {% assign news = site.news | sort: "date" | reverse %}
+    {% for item in news limit: 5 %}
+      <tr>
+        <th scope="row" style="width: 20%">{{ item.date | date: "%b %Y" }}</th>
+        <td>{{ item.content | remove: "<p>" | remove: "</p>" }}</td>
+      </tr>
+    {% endfor %}
+  </table>
+</div>
 
 ## [selected publications]({{ '/publications/' | relative_url }})
 

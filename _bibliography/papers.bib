@@ -13,6 +13,8 @@
 %    selected    entry shown on the home page
 %    bibtex_show "Bib" button
 %    hal         HAL identifier ("HAL" button)
+%    axis        research page the entry is listed on (hpc, lowmach,
+%                twophase, radiation); not shown on the site
 % ============================================================================
 
 % ------------------------------------------------------------ Journal papers --
@@ -27,6 +29,7 @@
 }
 
 @article{bilotta2026acoustic,
+  axis        = {twophase},
   abbr        = {C\&F},
   author      = {Bilotta, Giuseppe and Zarei, Alireza and Cristofaro, Roberta and H{\'e}rault, Alexis and Saikali, Elie and Derakhti, Morteza},
   title       = {Computational performance versus numerical accuracy in the acoustic terms of weakly-compressible {SPH}},
@@ -39,6 +42,7 @@
 }
 
 @article{saikali2025trust,
+  axis        = {hpc},
   abbr        = {EPJ N},
   author      = {Saikali, Elie and Bruneton, Adrien and Ledac, Pierre and Bourgeois, Remi},
   title       = {{TRUST}: the {HPC} open-source {CFD} platform -- from {CPU} to {GPU}},
@@ -52,6 +56,7 @@
 }
 
 @article{rykner2024plateau,
+  axis        = {twophase},
   abbr        = {JFM},
   author      = {Rykner, Matthieu and Saikali, Elie and Bruneton, Adrien and Mathieu, Beno{\^i}t and Nikolayev, Vadim S.},
   title       = {{Plateau--Rayleigh} instability in a capillary: assessing the importance of inertia},
@@ -65,6 +70,7 @@
 }
 
 @article{tecchio2024microlayer,
+  axis        = {twophase},
   abbr        = {IJHMT},
   author      = {Tecchio, Cassiano and Cariteau, Benjamin and Le Houedec, Corentin and Bois, Guillaume and Saikali, Elie and Zalczer, Gilbert and Vassant, Simon and Roca i Cabarrocas, Pere and Bulkin, Pavel and Charliac, J{\'e}r{\^o}me and Nikolayev, Vadim S.},
   title       = {Microlayer evaporation during bubble growth in nucleate boiling},
@@ -77,6 +83,7 @@
 }
 
 @article{saikali2022reaction,
+  axis        = {twophase},
   abbr        = {CEC},
   author      = {Saikali, Elie and Bois, Guillaume and Rodio, M. G. and Bieder, Ulrich and Bertrand, M. and Leterrier, N. and Dolias, Y.},
   title       = {Influence of the hydrodynamics and the reaction-rate formulation in modeling infinitely fast irreversible reactions in a turbulent un-baffled chemical reactor},
@@ -90,6 +97,7 @@
 }
 
 @article{bilotta2022bicgstab,
+  axis        = {twophase},
   abbr        = {JCP},
   author      = {Bilotta, Giuseppe and Zago, Vito and Centorrino, Veronica and Dalrymple, Robert A. and H{\'e}rault, Alexis and Del Negro, Ciro and Saikali, Elie},
   title       = {A numerically robust, parallel-friendly variant of {BiCGSTAB} for the semi-implicit integration of the viscous term in {Smoothed Particle Hydrodynamics}},
@@ -103,6 +111,7 @@
 }
 
 @article{saikali2021vortex,
+  axis        = {twophase},
   abbr        = {NED},
   author      = {Saikali, Elie and Bois, Guillaume and Rodio, M. G. and Bieder, Ulrich and Burlot, Alan and Bertrand, M.},
   title       = {Validation of the hydrodynamics in a turbulent un-baffled vortex reactor at two different stirring {Reynolds} numbers},
@@ -115,6 +124,7 @@
 }
 
 @article{saikali2020confined,
+  axis        = {lowmach},
   abbr        = {IJHMT},
   author      = {Saikali, Elie and Sergent, Anne and Wang, Yanshu and Le Qu{\'e}r{\'e}, Patrick and Bernard-Michel, Gilles and Tenaud, Christian},
   title       = {A well-resolved numerical study of a turbulent buoyant helium jet in a highly-confined two-vented enclosure},
@@ -128,6 +138,7 @@
 }
 
 @article{saikali2020stirred,
+  axis        = {twophase},
   abbr        = {CES},
   author      = {Saikali, Elie and Rodio, M. G. and Bois, Guillaume and Bieder, Ulrich and Leterrier, N. and Bertrand, M. and Dolias, Y.},
   title       = {Validation of the hydrodynamics in a turbulent un-baffled stirred tank: a necessity for vortex-reactor precipitation studies},
@@ -140,6 +151,7 @@
 }
 
 @article{saikali2020single,
+  axis        = {twophase},
   abbr        = {IJCFD},
   author      = {Saikali, Elie and Bilotta, Giuseppe and H{\'e}rault, Alexis and Zago, Vito},
   title       = {Accuracy improvements for single precision implementations of the {SPH} method},
@@ -153,6 +165,7 @@
 }
 
 @article{bernardmichel2019comparisons,
+  axis        = {lowmach},
   abbr        = {IJHE},
   author      = {Bernard-Michel, Gilles and Saikali, Elie and Sergent, Anne and Tenaud, Christian},
   title       = {Comparisons of experimental measurements and large eddy simulations for a helium release in a two vents enclosure},
@@ -166,6 +179,7 @@
 }
 
 @article{saikali2019domain,
+  axis        = {lowmach},
   abbr        = {IJHE},
   author      = {Saikali, Elie and Bernard-Michel, Gilles and Sergent, Anne and Tenaud, Christian and Salem, R.},
   title       = {Highly resolved large eddy simulations of a binary mixture flow in a cavity with two vents: influence of the computational domain},
@@ -180,6 +194,7 @@
 
 % ----------------------------------------------------------------- Submitted --
 @unpublished{saikali2026ducts,
+  axis        = {lowmach},
   abbr        = {C\&F},
   author      = {Saikali, Elie},
   title       = {Friction-dominated gas flows in long ducts with a segregated low-{Mach} solver: total-pressure equation of state, energy consistency and time coupling},
@@ -190,6 +205,7 @@
 }
 
 @unpublished{saikali2026jcp,
+  axis        = {lowmach},
   abbr        = {JCP},
   author      = {Saikali, Elie},
   title       = {Beyond the uniform thermodynamic pressure: a low-{Mach} number model with hydrostatic correction for stratified closed domains},
@@ -201,6 +217,7 @@
 
 % ------------------------------------------------------------ In preparation --
 @unpublished{rykner2026gasflow,
+  axis        = {twophase},
   author      = {Rykner, Matthieu and Saikali, Elie and Bruneton, Adrien and Mathieu, Beno{\^i}t and Nikolayev, Vadim S.},
   title       = {{Plateau--Rayleigh} instability in a capillary: effect of an imposed gas flow},
   note        = {In preparation},
@@ -209,6 +226,7 @@
 }
 
 @unpublished{eon2026lithium,
+  axis        = {hpc},
   author      = {Eon, Luis and Le Tellier, Romain and Manzanarez, Herv{\'e} and Plapp, Mathis and Saikali, Elie and Chandesris, Marion},
   title       = {Emergent domain morphologies during lithium staging in graphite: a {2D} multilayer {Cahn--Hilliard} study},
   note        = {In preparation},
@@ -218,6 +236,7 @@
 
 % ------------------------------------------------ Peer-reviewed conferences --
 @inproceedings{letellier2026ermsar,
+  axis        = {radiation},
   abbr        = {ERMSAR},
   author      = {Le Tellier, Romain and Saikali, Elie and Calloo, Ansar},
   title       = {Direct numerical evaluation of core equivalent conductivity: a comparative analysis of open rod and flat plate assemblies},
@@ -228,6 +247,7 @@
 }
 
 @inproceedings{bulgarelli2026physor,
+  axis        = {radiation},
   abbr        = {PHYSOR},
   author      = {Bulgarelli, Lorenzo and Calloo, Ansar and Saikali, Elie and Le Tellier, Romain},
   title       = {A {Monte Carlo} ray tracing algorithm for estimating view factors for the {TRUST/TrioCFD} code system},
@@ -238,6 +258,7 @@
 }
 
 @inproceedings{saikali2024gpu,
+  axis        = {hpc},
   abbr        = {SNA+MC},
   author      = {Saikali, Elie and Bruneton, Adrien and Ledac, Pierre},
   title       = {Performances of the {CFD} open-source {HPC} platform {TRUST} on {GPUs}},
@@ -251,6 +272,7 @@
 }
 
 @inproceedings{reiss2024multiphase,
+  axis        = {hpc},
   abbr        = {SNA+MC},
   author      = {Reiss, Corentin and Gerschenfeld, Antoine and Saikali, Elie and Gorsse, Yannick and Burlot, Alan},
   title       = {Presenting the multi-phase solver implemented in the open source {TrioCFD} code based on the {TRUST HPC} platform},
@@ -264,6 +286,7 @@
 }
 
 @inproceedings{tecchio2024exhft,
+  axis        = {twophase},
   abbr        = {ExHFT},
   author      = {Tecchio, Cassiano and Le Houedec, Corentin and Cariteau, Benjamin and Bois, Guillaume and Saikali, Elie and Zalczer, Gilbert and Roca i Cabarrocas, Pere and Bulkin, Pavel and Charliac, J{\'e}r{\^o}me and Vassant, Simon and Nikolayev, Vadim S.},
   title       = {Near-wall heat transfer phenomena during bubble growth in nucleate boiling},
@@ -276,6 +299,7 @@
 }
 
 @inproceedings{bilotta2023spheric,
+  axis        = {twophase},
   abbr        = {SPHERIC},
   author      = {Bilotta, Giuseppe and H{\'e}rault, Alexis and Saikali, Elie and Dalrymple, Robert A.},
   title       = {Stability and performance of the acoustic terms in {WCSPH}},
@@ -286,6 +310,7 @@
 }
 
 @inproceedings{saikali2021ichs,
+  axis        = {lowmach},
   abbr        = {ICHS},
   author      = {Saikali, Elie and Ledac, Pierre and Bruneton, Adrien and Khizar, A. and Bourcier, Christophe and Bernard-Michel, Gilles and Adam, E. and Houssin-Agbomson, D.},
   title       = {Numerical modeling of a moderate hydrogen leakage in a typical two-vented fuel cell configuration},
@@ -296,6 +321,7 @@
 }
 
 @inproceedings{ruizvasquez2021isic,
+  axis        = {twophase},
   abbr        = {ISIC},
   author      = {Ruiz Vasquez, C. C. and Lebaz, N. and Mangin, D. and Bertrand, M. and Saikali, Elie and Rodio, M. G. and Bois, Guillaume and Bieder, Ulrich},
   title       = {A compartmental-based approach for the modelling of a vortex precipitation reactor for nuclear energy applications},
@@ -307,6 +333,7 @@
 }
 
 @inproceedings{saikali2020ath,
+  axis        = {twophase},
   abbr        = {ATH},
   author      = {Saikali, Elie and Rodio, M. G. and Bois, Guillaume and Bieder, Ulrich and Leterrier, N. and Bertrand, M.},
   title       = {Validation of the hydrodynamics in a turbulent un-baffled vortex-reactor at two different stirring {Reynolds} numbers},
@@ -317,6 +344,7 @@
 }
 
 @inproceedings{wang2019ichtfm,
+  axis        = {lowmach},
   abbr        = {Conf.},
   author      = {Wang, Yanshu and Sergent, Anne and Bernard-Michel, Gilles and Le Qu{\'e}r{\'e}, Patrick and Saikali, Elie},
   title       = {Numerical assessment of confinement effect and flow structure in case of hydrogen release in a two-vented cavity},
@@ -327,6 +355,7 @@
 }
 
 @inproceedings{bilotta2019spheric,
+  axis        = {twophase},
   abbr        = {SPHERIC},
   author      = {Bilotta, Giuseppe and Zago, Vito and H{\'e}rault, Alexis and Saikali, Elie and Dalrymple, Robert A.},
   title       = {Bigger, cleaner, faster: notes on the implementation of a powerful, flexible, high-performance {SPH} computational engine},
@@ -337,6 +366,7 @@
 }
 
 @inproceedings{saikali2018eccm,
+  axis        = {lowmach},
   abbr        = {ECCM-ECFD},
   author      = {Saikali, Elie and Sergent, Anne and Tenaud, Christian and Bernard-Michel, Gilles},
   title       = {Numerical modelling of an air-helium buoyant jet in a two vented enclosure},
@@ -347,6 +377,7 @@
 }
 
 @inproceedings{saikali2017ichs,
+  axis        = {lowmach},
   abbr        = {ICHS},
   author      = {Saikali, Elie and Bernard-Michel, Gilles and Sergent, Anne and Tenaud, Christian and Salem, R.},
   title       = {Highly resolved large eddy simulations of a transitional air-helium buoyant jet in a two vented enclosure: validation against particle image velocimetry experiments},
@@ -359,6 +390,7 @@
 % Added for the site, from the publication list of the previous website.
 % Not in the frozen CV of the HDR dossier.
 @inproceedings{bernardmichel2017ichs,
+  axis        = {lowmach},
   abbr        = {ICHS},
   author      = {Bernard-Michel, Gilles and Saikali, Elie and Houssin-Agbomson, D.},
   title       = {Experimental measurements, {CFD} simulations and model for helium release in a two vents enclosure},
@@ -370,6 +402,7 @@
 
 % ------------------------------------------------------ Other communications --
 @inproceedings{japhet2026canum,
+  axis        = {hpc},
   abbr        = {CANUM},
   author      = {Japhet, Caroline and Kraemer, Valentin and Omnes, Pascal and Saikali, Elie},
   title       = {Couplage de la d{\'e}composition de domaine ({OSWR}) avec un algorithme de projection de pression},
@@ -380,6 +413,7 @@
 }
 
 @inproceedings{rykner2025ima,
+  axis        = {twophase},
   abbr        = {IMA},
   author      = {Rykner, Matthieu and Dietze, G. and Bruneton, Adrien and Saikali, Elie and Mathieu, Beno{\^i}t and Nikolayev, Vadim S.},
   title       = {Convective-absolute and dripping-jetting transitions in core-annular flow within fuel cells},
@@ -390,6 +424,7 @@
 }
 
 @inproceedings{rykner2025icmf,
+  axis        = {twophase},
   abbr        = {ICMF},
   author      = {Rykner, Matthieu and Saikali, Elie and Bruneton, Adrien and Mathieu, Beno{\^i}t and Nikolayev, Vadim S.},
   title       = {Numerical modelling of {Plateau--Rayleigh} instability in capillary tubes of fuel cells},
@@ -400,6 +435,7 @@
 }
 
 @inproceedings{couvez2024fmc,
+  axis        = {hpc},
   abbr        = {FMC},
   author      = {Couvez, Antonin and Gyuran, S. and Leterrier, N. and Omnes, Pascal and Saikali, Elie},
   title       = {Code coupling for the tube support plate clogging in steam generators},
@@ -410,6 +446,7 @@
 }
 
 @inproceedings{wang2019cfm,
+  axis        = {lowmach},
   abbr        = {CFM},
   author      = {Wang, Yanshu and Sergent, Anne and Bernard-Michel, Gilles and Le Qu{\'e}r{\'e}, Patrick and Saikali, Elie},
   title       = {Effet du confinement sur le d{\'e}veloppement d'un panache l{\'e}ger turbulent au sein d'une cavit{\'e} munie de deux {\'e}vents},
@@ -420,6 +457,7 @@
 }
 
 @inproceedings{saikali2017cfm,
+  axis        = {lowmach},
   abbr        = {CFM},
   author      = {Saikali, Elie and Sergent, Anne and Bernard-Michel, Gilles and Tenaud, Christian},
   title       = {Large eddy simulations of an air-helium buoyant jet in a two vented enclosure: influence of the outlet boundary condition},
@@ -431,6 +469,7 @@
 
 % -------------------------------------------------------------------- Thesis --
 @phdthesis{saikali2018thesis,
+  axis        = {lowmach},
   abbr        = {PhD},
   author      = {Saikali, Elie},
   title       = {Numerical modelling of an air-helium buoyant jet in a two vented enclosure},
