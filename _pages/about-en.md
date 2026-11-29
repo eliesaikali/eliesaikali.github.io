@@ -14,7 +14,6 @@ home:
     - { value: "13", label: "journal papers" }
     - { value: "13", label: "conference papers" }
     - { value: "4", label: "co-supervised PhD theses" }
-    - { value: "2 B", label: "cells (DNS)" }
   banner: /assets/img/research/banner_kelvin_helmholtz.jpg
   banner_alt: Kelvin–Helmholtz instability simulated with TRUST
   banner_caption: Kelvin–Helmholtz instability simulated with TRUST.

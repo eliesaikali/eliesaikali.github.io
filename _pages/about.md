@@ -14,7 +14,6 @@ home:
     - { value: "13", label: "articles de revue" }
     - { value: "13", label: "conférences avec actes" }
     - { value: "4", label: "thèses co-encadrées" }
-    - { value: "2 Md", label: "mailles (DNS)" }
   banner: /assets/img/research/banner_kelvin_helmholtz.jpg
   banner_alt: Instabilité de Kelvin–Helmholtz simulée avec TRUST
   banner_caption: Instabilité de Kelvin–Helmholtz simulée avec TRUST.

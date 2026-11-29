@@ -302,20 +302,17 @@ html[data-theme="dark"] .home-name {
 
 // Key figures
 .home-stats {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  display: flex;
   border: 1px solid var(--site-line);
   border-radius: 18px;
   background: var(--site-card);
   overflow: hidden;
   margin-bottom: 2.5rem;
-
-  @media (max-width: 767px) {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 }
 
 .home-stat {
+  flex: 1 1 0;
+  min-width: 0;
   padding: 1.3rem 1.5rem;
   border-left: 1px solid var(--site-line);
 
@@ -323,14 +320,8 @@ html[data-theme="dark"] .home-name {
     border-left: 0;
   }
 
-  @media (max-width: 767px) {
-    &:nth-child(3) {
-      border-left: 0;
-    }
-
-    &:nth-child(n + 3) {
-      border-top: 1px solid var(--site-line);
-    }
+  @media (max-width: 575px) {
+    padding: 1rem 0.9rem;
   }
 }
 
