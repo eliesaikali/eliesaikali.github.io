@@ -11,12 +11,13 @@ importance: 2
 ## Plateau–Rayleigh instability in capillaries
 
 In the capillaries of fuel cells, a liquid film can become unstable and form liquid plugs.
-I studied this phenomenon with M. Rykner during his PhD thesis.
+This phenomenon was the topic of the PhD thesis of Matthieu Rykner (2022–2025), which I co-supervised.
 
 ## SPH method on GPU (GPUSPH)
 
 I contribute to the open-source [GPUSPH](https://www.gpusph.org/) code, in collaboration with EDF R&D, INGV Catania and Cnam.
-My work deals with numerical accuracy, boundary conditions and a semi-implicit BiCGSTAB solver for the viscous term.
+My work deals with numerical accuracy and boundary conditions.
+I also contributed to the development of a semi-implicit BiCGSTAB solver for the viscous term.
 INGV uses this solver to simulate lava flows of Etna.
 
 Examples of GPUSPH simulations:
@@ -42,10 +43,6 @@ Examples of GPUSPH simulations:
 
 I validated the hydrodynamics of un-baffled stirred reactors, then modelled fast precipitation reactions in TrioCFD.
 Example: LES on about 3.5 million tetrahedra, with 112 MPI processes (OCCIGEN, CINES).
-
-## Outlook
-
-Water condensation in fuel-cell channels.
 
 ## Related publications
 

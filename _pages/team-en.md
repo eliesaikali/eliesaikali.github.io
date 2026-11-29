@@ -3,7 +3,7 @@ layout: page
 lang: en
 title: team
 permalink: /team/
-description: PhD students, post-docs and interns I supervise or have supervised.
+description: PhD students, post-docs and interns I co-supervise or have co-supervised.
 nav: true
 nav_order: 3
 ---
@@ -13,7 +13,7 @@ nav_order: 3
 - **Antonin Monneret** (since Nov. 2026). Radiative heat transfer, efficient numerical solution. With A. Calloo; supervisor R. Le Tellier.
 - **Blessing Akpan** (since 2024, defence planned in October 2027). CFD for the thermal hydraulics of underground gas storage in caverns. With Z. Hamidouche; supervisor P. Paricaud; funded by Storengy.
 - **Valentin Kraemer** (since 2024, defence planned in October 2027). Space–time domain decomposition for incompressible flows. With C. Japhet; supervisor P. Omnes.
-- **Matthieu Rykner** (2022–2025, defended on 24 November 2025). Liquid plugs from the Plateau–Rayleigh instability in fuel-cell capillaries. With A. Bruneton; supervisor V. Nikolayev.
+- **Matthieu Rykner** (2022–2025, defended on 24 November 2025). Liquid plugs from the Plateau–Rayleigh instability in fuel-cell capillaries. With A. Bruneton and B. Mathieu; supervisor V. Nikolayev.
 
 ## Post-docs (co-supervision)
 

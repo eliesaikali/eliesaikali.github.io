@@ -8,7 +8,7 @@ nav: true
 nav_order: 4
 ---
 
-## Codes I develop
+## Codes and developments
 
 **[TRUST](https://cea-trust-platform.github.io)** — open-source HPC CFD platform developed at CEA. I have been one of its main developers since 2020. Source code: [github.com/cea-trust-platform](https://github.com/cea-trust-platform).
 
@@ -18,7 +18,7 @@ nav_order: 4
 
 **[GPUSPH](https://www.gpusph.org/)** — the first implementation of weakly-compressible SPH to run entirely on GPU, with CUDA. Open-source code, developed with INGV Catania and Cnam.
 
-**EmbreeToTRUST** — view factors computed by Monte Carlo ray tracing, for the radiation models of TRUST.
+**EmbreeToTRUST** — view factors computed by Monte Carlo ray tracing, for the radiation models of TRUST. Developed during the internships of L. Bulgarelli and A. Monneret.
 
 ## Tools I use
 

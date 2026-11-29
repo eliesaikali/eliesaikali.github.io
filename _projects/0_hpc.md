@@ -14,7 +14,7 @@ Ce travail sert de socle aux trois axes de recherche.
 ## Contributions
 
 - Schémas spatiaux et temporels, architecture du code.
-- Indexation 64 bits pour les très grands maillages.
+- Contribution à l'indexation 64 bits pour les très grands maillages.
 - Interpolation parallèle avec MEDCoupling.
 - Post-traitement massivement parallèle au format CGNS.
 - Visualisation in-situ de particules (voir ci-dessous).
@@ -22,7 +22,7 @@ Ce travail sert de socle aux trois axes de recherche.
 - Module de champ de phase de TrioCFD.
 - Contribution au portage GPU.
 - Nombreux couplages de codes du CEA.
-- Décomposition de domaine espace–temps (thèse de V. Kraemer).
+- Décomposition de domaine espace–temps (co-encadrement de la thèse de V. Kraemer).
 
 ## Visualisation in-situ de particules
 

@@ -10,7 +10,7 @@ importance: 3
 This axis is under development.
 
 - Radiation models for transparent and semi-transparent media in TRUST.
-- **EmbreeToTRUST**: view factors computed by Monte Carlo ray tracing.
+- **EmbreeToTRUST**: view factors computed by Monte Carlo ray tracing, developed during the internships of L. Bulgarelli and A. Monneret.
 - Conduction–radiation coupling and reference calculations.
 
 ## Outlook

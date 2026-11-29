@@ -10,7 +10,7 @@ importance: 3
 Cet axe est en développement.
 
 - Modèles de rayonnement en milieux transparents et semi-transparents dans TRUST.
-- **EmbreeToTRUST** : calcul des facteurs de vue par lancer de rayons Monte Carlo.
+- **EmbreeToTRUST** : calcul des facteurs de vue par lancer de rayons Monte Carlo, développé pendant les stages de L. Bulgarelli et A. Monneret.
 - Couplage conduction–rayonnement et calculs de référence.
 
 ## Perspective

@@ -3,7 +3,7 @@ layout: page
 lang: fr
 title: équipe
 permalink: /team/
-description: Doctorants, post-doctorants et stagiaires que j'encadre ou ai encadrés.
+description: Doctorants, post-doctorants et stagiaires que je co-encadre ou ai co-encadrés.
 nav: true
 nav_order: 3
 ---
@@ -13,7 +13,7 @@ nav_order: 3
 - **Antonin Monneret** (depuis nov. 2026). Transfert de chaleur par rayonnement, résolution numérique efficace. Avec A. Calloo ; directeur R. Le Tellier.
 - **Blessing Akpan** (depuis 2024, soutenance prévue en octobre 2027). CFD pour la thermo-hydraulique du stockage souterrain de gaz en cavité. Avec Z. Hamidouche ; directeur P. Paricaud ; financement Storengy.
 - **Valentin Kraemer** (depuis 2024, soutenance prévue en octobre 2027). Décomposition de domaine espace–temps pour les écoulements incompressibles. Avec C. Japhet ; directeur P. Omnes.
-- **Matthieu Rykner** (2022–2025, thèse soutenue le 24/11/2025). Bouchons liquides par instabilité de Plateau–Rayleigh dans les capillaires de piles à combustible. Avec A. Bruneton ; directeur V. Nikolayev.
+- **Matthieu Rykner** (2022–2025, thèse soutenue le 24/11/2025). Bouchons liquides par instabilité de Plateau–Rayleigh dans les capillaires de piles à combustible. Avec A. Bruneton et B. Mathieu ; directeur V. Nikolayev.
 
 ## Post-doctorants (co-encadrement)
 

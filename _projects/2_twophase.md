@@ -11,12 +11,13 @@ importance: 2
 ## Instabilité de Plateau–Rayleigh dans les capillaires
 
 Dans les capillaires des piles à combustible, un film liquide peut se déstabiliser et former des bouchons.
-J'ai étudié ce phénomène avec M. Rykner pendant sa thèse.
+Ce phénomène est le sujet de la thèse de Matthieu Rykner (2022–2025), que j'ai co-encadrée.
 
 ## Méthode SPH sur GPU (GPUSPH)
 
 Je contribue au code open source [GPUSPH](https://www.gpusph.org/), en collaboration avec EDF R&D, l'INGV Catania et le Cnam.
-Mes travaux portent sur la précision numérique, les conditions aux limites et un solveur BiCGSTAB semi-implicite pour le terme visqueux.
+Mes travaux portent sur la précision numérique et les conditions aux limites.
+J'ai aussi contribué au développement d'un solveur BiCGSTAB semi-implicite pour le terme visqueux.
 L'INGV utilise ce solveur pour simuler des coulées de lave de l'Etna.
 
 Exemples de simulations GPUSPH :
@@ -42,10 +43,6 @@ Exemples de simulations GPUSPH :
 
 J'ai validé l'hydrodynamique de réacteurs agités sans chicanes, puis modélisé des réactions de précipitation rapides dans TrioCFD.
 Exemple : LES sur environ 3,5 millions de tétraèdres, avec 112 processus MPI (OCCIGEN, CINES).
-
-## Perspective
-
-Condensation de l'eau dans les canaux de pile.
 
 ## Publications associées
 

@@ -14,7 +14,7 @@ This work is the common basis of the three research axes.
 ## Contributions
 
 - Spatial and temporal schemes, code architecture.
-- 64-bit indexing for very large meshes.
+- Contribution to 64-bit indexing for very large meshes.
 - Parallel interpolation with MEDCoupling.
 - Massively parallel post-processing in the CGNS format.
 - In-situ particle visualisation (see below).
@@ -22,7 +22,7 @@ This work is the common basis of the three research axes.
 - Phase-field module of TrioCFD.
 - Contribution to the GPU port.
 - Many couplings between CEA codes.
-- Space–time domain decomposition (PhD thesis of V. Kraemer).
+- Space–time domain decomposition (co-supervision of the PhD thesis of V. Kraemer).
 
 ## In-situ particle visualisation
 

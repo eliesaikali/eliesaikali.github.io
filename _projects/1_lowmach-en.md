@@ -12,7 +12,7 @@ importance: 1
 
 I study light jets in confined spaces, typical of a hydrogen leak in a ventilated enclosure.
 The LES are validated against experimental measurements.
-Reference DNS complete these calculations: up to 2 billion cells, with about 50,000 MPI processes (IRENE AMD, ROME).
+A reference DNS completes these calculations: 2 billion cells, with about 50,000 MPI processes (IRENE AMD, ROME).
 
 Example: LES with TRUST/TrioCFD on about 250 million cells, with 5,376 MPI processes (IRENE ROME, CCRT), in the 1 m³ two-vented GAMELAN cavity.
 
@@ -21,10 +21,6 @@ Example: LES with TRUST/TrioCFD on about 250 million cells, with 5,376 MPI proce
 - **Hydrostatic correction** for stratified closed domains. Application to underground gas storage in caverns (PhD thesis of B. Akpan, with Storengy).
 - **Total-pressure formulation** for friction-dominated flows in long ducts. Application to fuel cells (post-doctorate of P.-H. Musiedlak, AIDAS project with CEA Liten and Forschungszentrum Jülich).
 - **Species-selective mass source terms**.
-
-## Outlook
-
-Real gases and closed domains.
 
 ## Related publications
 

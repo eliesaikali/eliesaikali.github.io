@@ -8,7 +8,7 @@ nav: true
 nav_order: 4
 ---
 
-## Codes que je développe
+## Codes et développements
 
 **[TRUST](https://cea-trust-platform.github.io)** — plateforme open source de CFD pour le HPC, développée au CEA. J'en suis l'un des principaux développeurs depuis 2020. Code source : [github.com/cea-trust-platform](https://github.com/cea-trust-platform).
 
@@ -18,7 +18,7 @@ nav_order: 4
 
 **[GPUSPH](https://www.gpusph.org/)** — première implémentation de la méthode SPH faiblement compressible entièrement exécutée sur GPU, avec CUDA. Code open source, développé avec l'INGV Catania et le Cnam.
 
-**EmbreeToTRUST** — calcul des facteurs de vue par lancer de rayons Monte Carlo, pour les modèles de rayonnement de TRUST.
+**EmbreeToTRUST** — calcul des facteurs de vue par lancer de rayons Monte Carlo, pour les modèles de rayonnement de TRUST. Développé pendant les stages de L. Bulgarelli et A. Monneret.
 
 ## Outils que j'utilise
 
