@@ -1,0 +1,145 @@
+---
+layout: default
+---
+{% comment %}
+  Home page of eliesaikali.github.io (not part of al-folio).
+  All texts come from the front matter of _pages/about.md (FR) and
+  _pages/about-en.md (EN), under the `home` key. The body of those files
+  is the short biography shown in the "about" section.
+{% endcomment %}
+{% assign h = page.home %}
+
+<div class="home">
+  <!-- Hero -->
+  <section class="home-hero">
+    <div class="home-hero-text">
+      <p class="home-kicker">
+        {% for k in h.kicker %}
+          <span>{{ k }}</span>
+        {% endfor %}
+      </p>
+      <h1 class="home-name">{{ site.first_name }} {{ site.last_name }}</h1>
+      <p class="home-lead">{{ h.lead }}</p>
+      <p class="home-affiliation">
+        {% for a in h.affiliation %}
+          <span>{{ a }}</span>
+        {% endfor %}
+      </p>
+      <div class="home-cta">
+        <a class="home-btn home-btn-primary" href="{{ '/research/' | relative_url }}">{{ h.cta_research }} <i class="fa-solid fa-arrow-right"></i></a>
+        <a class="home-btn home-btn-ghost" href="#contact">{{ h.cta_contact }}</a>
+      </div>
+      <div class="home-social">{% social_links %}</div>
+    </div>
+    <div class="home-hero-photo">
+      <div class="home-photo-frame">
+        <img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="{{ h.photo_alt }}" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- Key figures -->
+  <section class="home-stats">
+    {% for s in h.stats %}
+      <div class="home-stat">
+        <div class="home-stat-value">{{ s.value }}</div>
+        <div class="home-stat-label">{{ s.label }}</div>
+      </div>
+    {% endfor %}
+  </section>
+
+  <!-- Simulation banner -->
+  {% if h.banner %}
+    <figure class="home-strip">
+      <img src="{{ h.banner | relative_url }}" alt="{{ h.banner_alt }}" loading="lazy">
+      {% if h.banner_caption %}<figcaption>{{ h.banner_caption }}</figcaption>{% endif %}
+    </figure>
+  {% endif %}
+
+  <!-- About -->
+  <section class="home-section">
+    <p class="home-section-kicker">{{ h.about_kicker }}</p>
+    <h2 class="home-section-title">{{ h.about_title }}</h2>
+    <div class="home-about">{{ content }}</div>
+  </section>
+
+  <!-- Research -->
+  <section class="home-section">
+    <p class="home-section-kicker">{{ h.research_kicker }}</p>
+    <h2 class="home-section-title">{{ h.research_title }}</h2>
+    <div class="home-cards">
+      {% assign sorted_projects = site.projects | sort: "importance" %}
+      {% for project in sorted_projects %}
+        <a class="home-card" href="{{ project.url | relative_url }}">
+          {% if project.img %}
+            <img src="{{ project.img | relative_url }}" alt="" loading="lazy">
+          {% else %}
+            <div class="home-card-noimg"></div>
+          {% endif %}
+          <div class="home-card-body">
+            <p class="home-card-label">{{ h.research_labels[project.importance] }}</p>
+            <h3>{{ project.title }}</h3>
+            <p>{{ project.description }}</p>
+            <span class="home-card-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="home-section">
+    <p class="home-section-kicker">{{ h.news_kicker }}</p>
+    <h2 class="home-section-title">{{ h.news_title }}</h2>
+    <ul class="home-news">
+      {% assign news = site.news | sort: "date" | reverse %}
+      {% for item in news limit: 5 %}
+        <li>
+          <span class="home-news-date">{{ item.date | date: h.date_format }}</span>
+          <span class="home-news-text">{{ item.content | remove: "<p>" | remove: "</p>" }}</span>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <!-- Selected publications -->
+  <section class="home-section">
+    <p class="home-section-kicker">{{ h.pubs_kicker }}</p>
+    <h2 class="home-section-title">{{ h.pubs_title }}</h2>
+    {% include selected_papers.liquid %}
+    <p class="home-more">
+      <a href="{{ '/publications/' | relative_url }}">{{ h.pubs_all }} <i class="fa-solid fa-arrow-right"></i></a>
+    </p>
+  </section>
+
+  <!-- Career -->
+  <section class="home-section">
+    <p class="home-section-kicker">{{ h.career_kicker }}</p>
+    <h2 class="home-section-title">{{ h.career_title }}</h2>
+    <ol class="home-timeline">
+      {% for c in h.career %}
+        <li>
+          <span class="home-timeline-year">{{ c.years }}</span>
+          <span class="home-timeline-what">{{ c.what }}</span>
+          <span class="home-timeline-where">{{ c.where }}</span>
+        </li>
+      {% endfor %}
+    </ol>
+    <p class="home-more">
+      <a href="{{ '/cv/' | relative_url }}">{{ h.career_all }} <i class="fa-solid fa-arrow-right"></i></a>
+    </p>
+  </section>
+
+  <!-- Contact -->
+  <section class="home-section home-contact" id="contact">
+    <p class="home-section-kicker">{{ h.contact_kicker }}</p>
+    <h2 class="home-section-title">{{ h.contact_title }}</h2>
+    <p><a href="mailto:{{ site.data.socials.email }}">{{ site.data.socials.email }}</a></p>
+    <p class="home-contact-address">
+      {% for line in h.address %}
+        {{ line }}<br>
+      {% endfor %}
+    </p>
+    <div class="home-social">{% social_links %}</div>
+  </section>
+</div>
